@@ -1,0 +1,9 @@
+* Rust
+    - ufuncify
+    - more functions, e.g. `Min`, `Max` (find the list of possible functions in SymPy and try to get mapping)
+    - choose float or int
+    - choose the bits of number, e.g. 8, 16, 32, 64, 128
+    - support generic function
+    - support pattern matching
+    - support big number, e.g. `num <https://github.com/rust-num/num>`_
+    - support `ndarray <https://github.com/bluss/rust-ndarray>`_
