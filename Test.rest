@@ -1,0 +1,6 @@
+.. code-block:: sh
+
+    pytest sympy/printing/tests/test_rust.py
+    pytest sympy/utilities/tests/test_codegen_rust.py
+    pytest --doctest-modules sympy/utilities/codegen.py
+    pytest --doctest-modules sympy/printing/rust.py
